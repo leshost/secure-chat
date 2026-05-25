@@ -120,7 +120,7 @@ if (!isset($_SESSION['user_id'])) {
 
 
 <footer class="text-center text-muted py-3 mt-2" style="font-size: 0.7rem;">
-    Secure Chat v1.2.0 &nbsp;·&nbsp; E2E RSA-OAEP + AES-GCM
+    <a href="https://github.com/leshost/secure-chat" target="_blank">Secure Chat v1.2.0</a> &nbsp;·&nbsp; E2E RSA-OAEP + AES-GCM
 </footer>
 
 </body>
